@@ -1,0 +1,47 @@
+.ctaSection {
+  position: relative;
+  padding: 80px 20px;
+  background: url("/cta-bg.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dark overlay */
+.ctaSection::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Content wrapper */
+.ctaContent {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  color: #fff;
+}
+
+/* Heading */
+.ctaTitle {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Subheading */
+.ctaSubtitle {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+/* Form wrapper (glass effect) */
+.formWrapper {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}

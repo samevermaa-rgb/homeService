@@ -1,0 +1,38 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  margin-top: 30px;
+  border-top: 1px solid #eee;
+  background: #ffffff;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Left */
+.footer-left h3 {
+  color: #4f46e5;
+  margin-bottom: 5px;
+}
+
+/* Center links */
+.footer-center {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-center a {
+  text-decoration: none;
+  color: #6b7280;
+  transition: 0.3s;
+}
+
+.footer-center a:hover {
+  color: #4f46e5;
+}
+
+/* Right */
+.footer-right {
+  font-size: 13px;
+}
